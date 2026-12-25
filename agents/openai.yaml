@@ -1,0 +1,4 @@
+interface:
+  display_name: "学习记录与错题复习"
+  short_description: "按科目每天整理一篇学习笔记，保留真实作答、错题、复习建议和总结"
+  default_prompt: "用 $obsidian-study-recorder 记录刚才的学习对话并保存到 Obsidian。"
